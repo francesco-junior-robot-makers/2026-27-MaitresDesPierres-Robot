@@ -1,4 +1,1 @@
-<xml xmlns="http://www.w3.org/1999/xhtml">
-  <block type="pxt-on-start"></block>
-  <block type="device_forever"></block>
-</xml>
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="cMxT6a$HTv/-A|iN?7GP" x="20" y="20"><statement name="HANDLER"><block type="device_led_enable" id="SwQ#]D.Xi)/Scu:seYQ2"><value name="on"><shadow type="logic_boolean" id="WdtpjC5vbdVk=b9OgHv#"><field name="BOOL">FALSE</field></shadow></value></block></statement></block><block type="device_forever" id="B6?|ub3B(xJhBuE{mM9K" x="317" y="21"></block></xml>
